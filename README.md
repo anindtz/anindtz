@@ -9,4 +9,4 @@ Statistics undergraduate at [Institut Teknologi Sepuluh Nopember (ITS)](https://
 
 **Tools**: Python (PyTorch, pandas, NumPy, scikit-learn, SciPy, matplotlib) · R, RStudio, R Shiny · SPSS · Minitab · LaTeX · Kaggle
 
-**Find me**: [LinkedIn](https://www.linkedin.com/in/aninditha-ariniputri)
+[LinkedIn](https://www.linkedin.com/in/aninditha-ariniputri)
